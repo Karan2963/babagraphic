@@ -418,6 +418,14 @@ export default function PublicHomePage() {
               >
                 <i className="fa-solid fa-phone text-sm"></i> +91 63064 74331
               </a>
+              <a
+                href="https://www.instagram.com/babagraphics.lanka/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="bg-gradient-to-r from-fuchsia-600 via-pink-600 to-orange-500 hover:opacity-90 text-white font-bold px-6 py-3 rounded-full flex items-center gap-2 transition shadow-md"
+              >
+                <i className="fa-brands fa-instagram text-lg"></i> Follow on Instagram
+              </a>
             </div>
           </div>
 
@@ -459,6 +467,17 @@ export default function PublicHomePage() {
               <div>
                 <span className="text-[10px] font-extrabold uppercase tracking-widest text-slate-400 block">WhatsApp</span>
                 <p className="text-sm font-semibold text-slate-100">Chat with us instantly</p>
+              </div>
+            </a>
+
+            {/* Instagram Card */}
+            <a href="https://www.instagram.com/babagraphics.lanka/" target="_blank" rel="noopener noreferrer" className="bg-slate-800/80 hover:bg-slate-800 border border-slate-700/80 rounded-2xl p-4 flex items-center gap-4 transition block group">
+              <div className="w-12 h-12 bg-pink-500/20 group-hover:bg-gradient-to-tr group-hover:from-amber-500 group-hover:via-pink-500 group-hover:to-purple-600 text-pink-400 group-hover:text-white rounded-xl flex items-center justify-center text-lg shrink-0 transition">
+                <i className="fa-brands fa-instagram"></i>
+              </div>
+              <div>
+                <span className="text-[10px] font-extrabold uppercase tracking-widest text-slate-400 block">Instagram</span>
+                <p className="text-sm font-semibold text-slate-100">@babagraphics.lanka</p>
               </div>
             </a>
 
@@ -525,6 +544,10 @@ export default function PublicHomePage() {
                 <i className="fa-brands fa-whatsapp text-emerald-500"></i>
                 <a href="https://wa.me/916306474331" target="_blank" rel="noopener noreferrer" className="hover:underline">WhatsApp Chat</a>
               </li>
+              <li className="flex items-center gap-2">
+                <i className="fa-brands fa-instagram text-pink-500"></i>
+                <a href="https://www.instagram.com/babagraphics.lanka/" target="_blank" rel="noopener noreferrer" className="hover:underline">@babagraphics.lanka</a>
+              </li>
             </ul>
           </div>
 
@@ -553,6 +576,15 @@ export default function PublicHomePage() {
           className="w-12 h-12 bg-blue-600 hover:bg-blue-700 text-white rounded-full flex items-center justify-center shadow-lg transition"
         >
           <i className="fa-solid fa-phone text-lg"></i>
+        </a>
+        <a
+          href="https://www.instagram.com/babagraphics.lanka/"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Follow on Instagram"
+          className="w-12 h-12 bg-gradient-to-tr from-amber-500 via-pink-500 to-purple-600 hover:opacity-90 text-white rounded-full flex items-center justify-center shadow-lg transition"
+        >
+          <i className="fa-brands fa-instagram text-xl"></i>
         </a>
         <a
           href="https://wa.me/916306474331"
