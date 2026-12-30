@@ -4,6 +4,7 @@ import React, { useState } from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
 import { useAuth, UserButton } from '@clerk/nextjs';
+import WebsitePlansSection from '@/components/WebsitePlansSection';
 
 export default function PublicHomePage() {
   const { isSignedIn } = useAuth();
@@ -30,7 +31,7 @@ export default function PublicHomePage() {
           </Link>
 
           {/* Desktop Nav */}
-          <nav className="hidden md:flex items-center gap-8 text-sm font-semibold text-slate-600">
+          <nav className="hidden md:flex items-center gap-5 lg:gap-7 text-sm font-semibold text-slate-600 whitespace-nowrap">
             <a href="#home" className="hover:text-blue-600 transition">Home</a>
             <Link href="/printing" className="text-blue-600 hover:text-blue-700 font-bold transition flex items-center gap-1.5">
               <span className="bg-blue-100 text-blue-700 text-[9px] font-black px-1.5 py-0.2 rounded-full uppercase tracking-wider">
@@ -39,6 +40,7 @@ export default function PublicHomePage() {
               Print & Design
             </Link>
             <a href="#services" className="hover:text-blue-600 transition">Services</a>
+            <a href="#website-plans" className="hover:text-blue-600 transition">Website Plans</a>
             <a href="#about" className="hover:text-blue-600 transition">Why Us</a>
             <a href="#location" className="hover:text-blue-600 transition">Location</a>
             <a href="#contact" className="hover:text-blue-600 transition">Contact</a>
@@ -331,6 +333,9 @@ export default function PublicHomePage() {
         </div>
       </section>
 
+      {/* ================= WEBSITE DEVELOPMENT PLANS SECTION ================= */}
+      <WebsitePlansSection />
+
       {/* ================= LOCATION & DIRECTIONS SECTION ================= */}
       <section id="location" className="max-w-7xl mx-auto px-6 py-12">
         <div className="bg-white border border-slate-200 rounded-3xl p-6 md:p-8 shadow-xl">
@@ -496,6 +501,7 @@ export default function PublicHomePage() {
             <ul className="space-y-2 text-xs font-semibold">
               <li><a href="#home" className="hover:text-white transition">Home</a></li>
               <li><a href="#services" className="hover:text-white transition">Services</a></li>
+              <li><a href="#website-plans" className="hover:text-white transition">Website Plans</a></li>
               <li><a href="#about" className="hover:text-white transition">Why Choose Us</a></li>
               <li><a href="#location" className="hover:text-white transition">Location & Directions</a></li>
               <li><a href="#contact" className="hover:text-white transition">Contact</a></li>
